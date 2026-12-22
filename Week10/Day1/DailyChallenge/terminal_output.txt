@@ -1,0 +1,25 @@
+INFO:mcp.server.lowlevel.server:Processing request of type ListResourcesRequest
+INFO:mcp.server.lowlevel.server:Processing request of type ListToolsRequest
+INFO:mcp.server.lowlevel.server:Processing request of type ReadResourceRequest
+INFO:root:cities://list was read
+INFO:mcp.server.lowlevel.server:Processing request of type CallToolRequest
+INFO:root:get_weather called for paris
+INFO:mcp.server.lowlevel.server:Processing request of type CallToolRequest
+Resources:
+- cities://list (list_cities)
+Tools:
+- get_weather
+cities://list ->
+jerusalem
+london
+new york
+paris
+tokyo
+get_weather(Paris) -> {
+  "city": "paris",
+  "temp_c": 21,
+  "condition": "sunny"
+}
+get_weather(Berlin) -> {
+  "error": "Unsupported city: Berlin. Try one of: paris, london, new york, jerusalem, tokyo"
+}
